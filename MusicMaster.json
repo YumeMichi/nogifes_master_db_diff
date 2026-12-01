@@ -3963,7 +3963,7 @@
     {
         "music_id": 410030,
         "music_name": "「じゃあね」が切ない",
-        "music_name_kana": "「じゃあね」がせつない",
+        "music_name_kana": "じゃあねがせつない",
         "search_word": [
             {
                 "word": "じゃあねが切ない"
@@ -4294,7 +4294,7 @@
         "information": "すごく良い曲だよー",
         "lyricist": "秋元 康",
         "composer": "オオヤギ ヒロオ",
-        "arranger": "オオヤギヒロオ"
+        "arranger": "オオヤギ ヒロオ"
     },
     {
         "music_id": 450030,
@@ -4321,7 +4321,7 @@
         "information": "すごく良い曲だよー",
         "lyricist": "秋元 康",
         "composer": "賀佐 泰洋",
-        "arranger": "賀佐泰洋"
+        "arranger": "賀佐 泰洋"
     },
     {
         "music_id": 450050,
@@ -4339,7 +4339,7 @@
         "information": "すごく良い曲だよー",
         "lyricist": "秋元 康",
         "composer": "川口 進，MiNE，Atsushi Shimada",
-        "arranger": "佐々木裕"
+        "arranger": "佐々木 裕"
     },
     {
         "music_id": 450070,
@@ -4411,7 +4411,7 @@
         "information": "すごく良い曲だよー",
         "lyricist": "秋元 康",
         "composer": "杉山 勝彦，河田 一真",
-        "arranger": "河田一真"
+        "arranger": "河田 一真"
     },
     {
         "music_id": 460040,
@@ -4519,6 +4519,20 @@
         "lyricist": "秋元 康",
         "composer": "菅井 達司，石崎 光",
         "arranger": "石崎 光"
+    },
+    {
+        "music_id": 480040,
+        "music_name": "君ばかり",
+        "music_name_kana": "きみばかり",
+        "search_word": [],
+        "music_type": 1,
+        "center_girl_id": 104,
+        "release_date": 2026040804,
+        "music_length": 140,
+        "information": "すごく良い曲だよー",
+        "lyricist": "おーちゃん",
+        "composer": "おーちゃん",
+        "arranger": "遠藤 ナオキ"
     },
     {
         "music_id": 10000010,

@@ -5774,5 +5774,341 @@
                 "data_num": 1
             }
         ]
+    },
+    {
+        "special_mission_id": 7857,
+        "special_mission_name": "「君ばかり」のLIVEを20回クリアしよう",
+        "disp_order": 7848,
+        "start_date": 1796277600,
+        "end_date": 1797087599,
+        "mission_type": 101,
+        "mission_param": "20003000@0@20@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 13,
+                "data_id": 0,
+                "data_num": 10
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7858,
+        "special_mission_name": "「チューリップ帽」を240個集めよう",
+        "disp_order": 7849,
+        "start_date": 1796277600,
+        "end_date": 1796309999,
+        "mission_type": 119,
+        "mission_param": "300@240@0@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 13,
+                "data_id": 0,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7859,
+        "special_mission_name": "「君ばかり」のLIVEを1回クリアしよう",
+        "disp_order": 7850,
+        "start_date": 1796277600,
+        "end_date": 1796309999,
+        "mission_type": 101,
+        "mission_param": "20003000@0@1@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 18,
+                "data_id": 746,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7860,
+        "special_mission_name": "「チューリップ帽」を240個集めよう",
+        "disp_order": 7851,
+        "start_date": 1796310000,
+        "end_date": 1796396399,
+        "mission_type": 119,
+        "mission_param": "300@240@0@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 13,
+                "data_id": 0,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7861,
+        "special_mission_name": "「君ばかり」のLIVEを1回クリアしよう",
+        "disp_order": 7852,
+        "start_date": 1796310000,
+        "end_date": 1796396399,
+        "mission_type": 101,
+        "mission_param": "20003000@0@1@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 18,
+                "data_id": 746,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7862,
+        "special_mission_name": "「チューリップ帽」を240個集めよう",
+        "disp_order": 7853,
+        "start_date": 1796396400,
+        "end_date": 1796482799,
+        "mission_type": 119,
+        "mission_param": "300@240@0@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 13,
+                "data_id": 0,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7863,
+        "special_mission_name": "「君ばかり」のLIVEを1回クリアしよう",
+        "disp_order": 7854,
+        "start_date": 1796396400,
+        "end_date": 1796482799,
+        "mission_type": 101,
+        "mission_param": "20003000@0@1@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 18,
+                "data_id": 746,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7864,
+        "special_mission_name": "「チューリップ帽」を240個集めよう",
+        "disp_order": 7855,
+        "start_date": 1796482800,
+        "end_date": 1796569199,
+        "mission_type": 119,
+        "mission_param": "300@240@0@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 13,
+                "data_id": 0,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7865,
+        "special_mission_name": "「君ばかり」のLIVEを1回クリアしよう",
+        "disp_order": 7856,
+        "start_date": 1796482800,
+        "end_date": 1796569199,
+        "mission_type": 101,
+        "mission_param": "20003000@0@1@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 18,
+                "data_id": 746,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7866,
+        "special_mission_name": "「チューリップ帽」を240個集めよう",
+        "disp_order": 7857,
+        "start_date": 1796569200,
+        "end_date": 1796655599,
+        "mission_type": 119,
+        "mission_param": "300@240@0@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 13,
+                "data_id": 0,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7867,
+        "special_mission_name": "「君ばかり」のLIVEを1回クリアしよう",
+        "disp_order": 7858,
+        "start_date": 1796569200,
+        "end_date": 1796655599,
+        "mission_type": 101,
+        "mission_param": "20003000@0@1@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 18,
+                "data_id": 746,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7868,
+        "special_mission_name": "「チューリップ帽」を240個集めよう",
+        "disp_order": 7859,
+        "start_date": 1796655600,
+        "end_date": 1796741999,
+        "mission_type": 119,
+        "mission_param": "300@240@0@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 13,
+                "data_id": 0,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7869,
+        "special_mission_name": "「君ばかり」のLIVEを1回クリアしよう",
+        "disp_order": 7860,
+        "start_date": 1796655600,
+        "end_date": 1796741999,
+        "mission_type": 101,
+        "mission_param": "20003000@0@1@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 18,
+                "data_id": 746,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7870,
+        "special_mission_name": "「チューリップ帽」を240個集めよう",
+        "disp_order": 7861,
+        "start_date": 1796742000,
+        "end_date": 1796828399,
+        "mission_type": 119,
+        "mission_param": "300@240@0@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 13,
+                "data_id": 0,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7871,
+        "special_mission_name": "「君ばかり」のLIVEを1回クリアしよう",
+        "disp_order": 7862,
+        "start_date": 1796742000,
+        "end_date": 1796828399,
+        "mission_type": 101,
+        "mission_param": "20003000@0@1@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 18,
+                "data_id": 746,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7872,
+        "special_mission_name": "「チューリップ帽」を240個集めよう",
+        "disp_order": 7863,
+        "start_date": 1796828400,
+        "end_date": 1796914799,
+        "mission_type": 119,
+        "mission_param": "300@240@0@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 13,
+                "data_id": 0,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7873,
+        "special_mission_name": "「君ばかり」のLIVEを1回クリアしよう",
+        "disp_order": 7864,
+        "start_date": 1796828400,
+        "end_date": 1796914799,
+        "mission_type": 101,
+        "mission_param": "20003000@0@1@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 18,
+                "data_id": 746,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7874,
+        "special_mission_name": "「チューリップ帽」を240個集めよう",
+        "disp_order": 7865,
+        "start_date": 1796914800,
+        "end_date": 1797001199,
+        "mission_type": 119,
+        "mission_param": "300@240@0@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 13,
+                "data_id": 0,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7875,
+        "special_mission_name": "「君ばかり」のLIVEを1回クリアしよう",
+        "disp_order": 7866,
+        "start_date": 1796914800,
+        "end_date": 1797001199,
+        "mission_type": 101,
+        "mission_param": "20003000@0@1@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 18,
+                "data_id": 746,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7876,
+        "special_mission_name": "「チューリップ帽」を240個集めよう",
+        "disp_order": 7867,
+        "start_date": 1797001200,
+        "end_date": 1797087599,
+        "mission_type": 119,
+        "mission_param": "300@240@0@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 13,
+                "data_id": 0,
+                "data_num": 1
+            }
+        ]
+    },
+    {
+        "special_mission_id": 7877,
+        "special_mission_name": "「君ばかり」のLIVEを1回クリアしよう",
+        "disp_order": 7868,
+        "start_date": 1797001200,
+        "end_date": 1797087599,
+        "mission_type": 101,
+        "mission_param": "20003000@0@1@0@0@0@0@0@0@0",
+        "reward_data": [
+            {
+                "data_type": 18,
+                "data_id": 746,
+                "data_num": 1
+            }
+        ]
     }
 ]

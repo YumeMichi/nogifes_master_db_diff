@@ -1,279 +1,15 @@
 [
     {
-        "name": "event_selectable_girl",
-        "file": "event_selectable_girl_mst.dat",
-        "version": 191,
-        "hash": "f6f88940851b1863174d9efbea30d80bb7e268b4bfeb40a2c33a94eea9a9bda0"
-    },
-    {
-        "name": "mix_material",
-        "file": "mix_material_mst.dat",
-        "version": 16,
-        "hash": "b817bd44ce934e02aca35ca72ed1e4361abeaa0e0b6290088fc9e7179e4f2d14"
-    },
-    {
-        "name": "unit_movie",
-        "file": "unit_movie_mst.dat",
-        "version": 106,
-        "hash": "7e11ff02404d625a68a333425f984187c7525f8d395d05e3644523d9b650a515"
-    },
-    {
-        "name": "home_photo",
-        "file": "home_photo_mst.dat",
-        "version": 251,
-        "hash": "d82ffa354f41bfcf56edcce279f8b16f84e70af5c9a17f560462896aa7fccdf6"
-    },
-    {
-        "name": "home_banner",
-        "file": "home_banner_mst.dat",
-        "version": 487,
-        "hash": "dd7c9543efbadd0416d99d937b61ef9f6ebcece6a75c72a9215d4c7ba5364a40"
-    },
-    {
-        "name": "dispatch_event_location",
-        "file": "dispatch_event_location_mst.dat",
-        "version": 5,
-        "hash": "6a2a0730639957767e3f9c1b8dbe857d6a2fbe2c1fb7a53f7cd7c9d7606506ac"
-    },
-    {
-        "name": "unit_evo_material",
-        "file": "unit_evo_material_mst.dat",
-        "version": 6,
-        "hash": "01361c7cd58b08ef45f19edb067c880885dc2b474b5d8130656f44bb757c4a8a"
-    },
-    {
-        "name": "gacha_mile_exchange",
-        "file": "gacha_mile_exchange_mst.dat",
-        "version": 112,
-        "hash": "fc84740ac174bb792118b4f8810c8fa56e8c9d91cb9f07e5552d6946cfbf1bd3"
-    },
-    {
-        "name": "gift_box_gacha",
-        "file": "gift_box_gacha_mst.dat",
-        "version": 15,
-        "hash": "9fdbd329c463bdcd96eb52c9a9b2a398d830ba3c342e796768738310ed2bcc27"
-    },
-    {
-        "name": "event_mission",
-        "file": "event_mission_mst.dat",
-        "version": 115,
-        "hash": "0b4d977fea467eb718f74a89c439779867a36312c6652a9054287616564b575b"
-    },
-    {
-        "name": "daily_mission",
-        "file": "daily_mission_mst.dat",
-        "version": 20,
-        "hash": "734e7661a1e07310e68cd44ff04e991f0c93d9be00f7f71cecbaf3556c2ea40a"
-    },
-    {
-        "name": "gacha_free_campaign",
-        "file": "gacha_free_campaign_mst.dat",
-        "version": 134,
-        "hash": "09c16b339b012ac047ebea2eb0a4d629294bcb40afb08cc33219619a03e07378"
-    },
-    {
-        "name": "rank_reward",
-        "file": "rank_reward_mst.dat",
-        "version": 18,
-        "hash": "2b4ca9e1abe4cb98e58cd64864f5d5010a2e03197a3c83db830a0d2317bb2285"
-    },
-    {
-        "name": "girl",
-        "file": "girl_mst.dat",
-        "version": 83,
-        "hash": "58d2efa5e1a80214d8c25a5a6dfca7519ad8da96f37682caf4401b53e9e4ee23"
-    },
-    {
-        "name": "home_bg",
-        "file": "home_bg_mst.dat",
-        "version": 60,
-        "hash": "f3bbfa58d0ba92b6d54621a56a4c0cb1a9b180053716047c00c0a9b76577b1b7"
-    },
-    {
-        "name": "dispatch",
-        "file": "dispatch_mst.dat",
-        "version": 10,
-        "hash": "83a61ae8d2f26f04ce7391d49c8e6a7334208932edf44787b180b30a22376937"
-    },
-    {
-        "name": "schedule",
-        "file": "schedule_mst.dat",
-        "version": 284,
-        "hash": "746cc576bc6499013cff7b70abc8bc4087e39d1e856423669f534444f2c1a5ab"
-    },
-    {
-        "name": "mission_live_clear_terms",
-        "file": "mission_live_clear_terms_mst.dat",
-        "version": 175,
-        "hash": "88864a386936c298cc04e60978ca7b2159df690119ae6551573c4ab20fa3eda9"
-    },
-    {
-        "name": "event_dec_lp",
-        "file": "event_dec_lp_mst.dat",
-        "version": 17,
-        "hash": "7ba4316c683fb20e74d1dfaa37d613d62cb4c66f7e25a6b236694bfa6585795b"
-    },
-    {
-        "name": "special_mission",
-        "file": "special_mission_mst.dat",
-        "version": 447,
-        "hash": "91341b8f8dc491b65806e97d039ea3f84d72f43f25bf1e5208f33b760a432b34"
-    },
-    {
-        "name": "piece",
-        "file": "piece_mst.dat",
-        "version": 10,
-        "hash": "f3d7b86cf0c95db637ae7c8ed082b2071b8a7200c52e1c24ded3241f4c75574d"
-    },
-    {
-        "name": "entry_event_exchange",
-        "file": "entry_event_exchange_mst.dat",
-        "version": 6,
-        "hash": "69e681dd55dd43d34492fde000e753eea315081521371b87d238efc7a41f2ec4"
-    },
-    {
-        "name": "unit_exceed_parameter",
-        "file": "unit_exceed_parameter_mst.dat",
-        "version": 11,
-        "hash": "9754876c779cc5f85bd6a929aadf6230f1b96dfb82967604e1d857747237b8a9"
-    },
-    {
-        "name": "live_tag",
-        "file": "live_tag_mst.dat",
-        "version": 1,
-        "hash": "42310d99fc31926ae2a404c8f1e8aef0168fc8a2c31bd28cfe7ec9a838060801"
-    },
-    {
-        "name": "encore_appear",
-        "file": "encore_appear_mst.dat",
-        "version": 5,
-        "hash": "1195fe3db25101669a4c7f46d610424e22ce4525656f848d7d29a88223199207"
-    },
-    {
-        "name": "player_level",
-        "file": "player_level_mst.dat",
-        "version": 21,
-        "hash": "432af38c196eb40cff503f149d7be08e2c4399698650e1be8bee80535aaafe86"
-    },
-    {
-        "name": "notes_rate",
-        "file": "notes_rate_mst.dat",
-        "version": 10,
-        "hash": "8ffaa91294ae780a0412bc097079c1de3e1b06691a69171dd78069f2451b862b"
-    },
-    {
-        "name": "grow_item",
-        "file": "grow_item_mst.dat",
-        "version": 5,
-        "hash": "dcd9c1acd0b5ff2624a7a82fa5a25698bc0fc3a724104ba007b096acb596cf76"
-    },
-    {
-        "name": "entry_event",
-        "file": "entry_event_mst.dat",
-        "version": 67,
-        "hash": "e88020bd85333f1e31f9ae726992961af625fc6d2cc30452c3579dfa89e8189d"
-    },
-    {
-        "name": "campaign",
-        "file": "campaign_mst.dat",
-        "version": 136,
-        "hash": "9f3731d5e91f09182f547914cd0c3e8bbe545405c651a1982071f31033b164a1"
-    },
-    {
-        "name": "center_effect",
-        "file": "center_effect_mst.dat",
-        "version": 52,
-        "hash": "e1b59f85b776a43d007dcab3e872b82ca86aa42309bc24d2a8b8f2e435294987"
-    },
-    {
-        "name": "synergy",
-        "file": "synergy_mst.dat",
-        "version": 31,
-        "hash": "e19142ffc7950e73c8a483d74476eeb089a5ccb766d474437a6a4f6bfa8be86e"
-    },
-    {
-        "name": "active_skill",
-        "file": "active_skill_mst.dat",
-        "version": 57,
-        "hash": "5258e60f600fcd5b07ad0da6d42db4f9a5c17244bbc1beeaca69540474f57639"
-    },
-    {
-        "name": "define",
-        "file": "define_mst.dat",
-        "version": 56,
-        "hash": "334777c42ea24ab8a7d0e413c07d02a30ee3551a334eb7c21fc7d24b1ed144e9"
-    },
-    {
-        "name": "live",
-        "file": "live_mst.dat",
-        "version": 775,
-        "hash": "3c5eb8b431b348e7568ffe51ca6911c4bb195c3c75c983a2c03a7b971b87884e"
-    },
-    {
         "name": "home_costume",
         "file": "home_costume_mst.dat",
         "version": 57,
         "hash": "2c1a937ca960d452c496328866c8d67173fdf34a8eaa5f648f9e61477d65144f"
     },
     {
-        "name": "resource",
-        "file": "resource_mst.dat",
-        "version": 1171,
-        "hash": "f97eddeecf4eb1d102a788f0787f6c7cfa1f6af808b254eacb3cc047193afd87"
-    },
-    {
-        "name": "shine_point_ranking_reward",
-        "file": "shine_point_ranking_reward_mst.dat",
-        "version": 123,
-        "hash": "c4cca87ce111339c6ae569a7e4b4abefa75d4624bece6a909038b91650829239"
-    },
-    {
-        "name": "gacha_ticket",
-        "file": "gacha_ticket_mst.dat",
-        "version": 207,
-        "hash": "d804271b3b88a653df81cc8c17d5516e5d47d6a29c040bbbd3d5e8543b1de531"
-    },
-    {
-        "name": "item_shop",
-        "file": "item_shop_mst.dat",
-        "version": 154,
-        "hash": "19902e9c296e857ee39f5190c7b22d38ad0cd77a7bab98fcfe735e565a38c934"
-    },
-    {
-        "name": "unit_rarity",
-        "file": "unit_rarity_mst.dat",
-        "version": 6,
-        "hash": "334801361695a08c4937ea0b989389026631a7a5dd336e5ae215d3570607d37d"
-    },
-    {
-        "name": "live_campaign",
-        "file": "live_campaign_mst.dat",
-        "version": 125,
-        "hash": "2666751bd36b12fba66af635088ef3b23ad72ffdd996b0fd847a64abeed2e2b5"
-    },
-    {
-        "name": "gacha_bonus",
-        "file": "gacha_bonus_mst.dat",
-        "version": 264,
-        "hash": "a1ab61aed5f7f46037500a22562acce56244c06ce7d43daa283c0fa708ec590a"
-    },
-    {
-        "name": "item_exchange",
-        "file": "item_exchange_mst.dat",
-        "version": 23,
-        "hash": "2f8e5e42b943944aa07b347076d3bda6a6bd6d32d6ba66a7a95f296a2549fa99"
-    },
-    {
-        "name": "highscore_ranking",
-        "file": "highscore_ranking_mst.dat",
-        "version": 217,
-        "hash": "8706d2a9037aecf9a2493bb203da662f2dae3d5801ad42e321e6a847f02c8894"
-    },
-    {
-        "name": "general_mission",
-        "file": "general_mission_mst.dat",
-        "version": 42,
-        "hash": "1b296323e5e4f8ca5d5b7a9a240b64348c8fcf826e0f657ed88baa622a432df2"
+        "name": "unit_exchange_ticket",
+        "file": "unit_exchange_ticket_mst.dat",
+        "version": 54,
+        "hash": "3185c764aee2b203ded83f920ab2c0c8d5187c757c8a05319aba68b4fbdc4d09"
     },
     {
         "name": "event_exchange",
@@ -284,152 +20,14 @@
     {
         "name": "unit",
         "file": "unit_mst.dat",
-        "version": 585,
-        "hash": "6cd4c276803f74f54b8fcf14ccc2b026a56188d0e73ae900e94a97c789ae1fd5"
+        "version": 588,
+        "hash": "0f152414adf9ea041372ef72ca7253e57f8a3c456e9dcea227deb059f92360cb"
     },
     {
-        "name": "invite_campaign",
-        "file": "invite_campaign_mst.dat",
-        "version": 10,
-        "hash": "85da90eb16e8a441f1b4b6e7e6ca65ae75d400bce4bbd8e519fce1cc8883d147"
-    },
-    {
-        "name": "shine_point_reward",
-        "file": "shine_point_reward_mst.dat",
-        "version": 117,
-        "hash": "f3e809b8565d936ce7b58d7d1d8b4562166b839aa07f80577bf77bf770739b1d"
-    },
-    {
-        "name": "unit_exchange",
-        "file": "unit_exchange_mst.dat",
-        "version": 118,
-        "hash": "b00b6b1c5935027458b4d792aeed0e6282c408efdb4af70f2f0dd5f1c55cf728"
-    },
-    {
-        "name": "scenario",
-        "file": "scenario_mst.dat",
-        "version": 185,
-        "hash": "b276a5d2f95f5c3ae29a912299f7b31d8a8c69037eae25980a1551bbfcc139f4"
-    },
-    {
-        "name": "title",
-        "file": "title_mst.dat",
-        "version": 220,
-        "hash": "506aff57020ec495540c73156e6e381f7a3f56c50863e88040b0d4d655d7be1e"
-    },
-    {
-        "name": "event_gacha",
-        "file": "event_gacha_mst.dat",
-        "version": 21,
-        "hash": "15bab6f71f9d3d72fa5db82c4689633d9c5d6b36566a635b467349371a150208"
-    },
-    {
-        "name": "reward_movie",
-        "file": "reward_movie_mst.dat",
-        "version": 274,
-        "hash": "740ecc0417157b58233fe3bd07ed81f9325a66292e9426ea56d9408ab77f6345"
-    },
-    {
-        "name": "item",
-        "file": "item_mst.dat",
-        "version": 22,
-        "hash": "25b05680dbf644a3c7584d431bcb54eaaa40500089ce722dc618125152865dac"
-    },
-    {
-        "name": "exchange",
-        "file": "exchange_mst.dat",
-        "version": 27,
-        "hash": "f32e490fcef1ac0163ac6921cdc3f75d734a6825ca45fb40927ca3af3a41716d"
-    },
-    {
-        "name": "gacha",
-        "file": "gacha_mst.dat",
-        "version": 855,
-        "hash": "529662dbbc25ee067fdab7a276a1e4d1a9abed82a3d5be6132a9f0b6c81ce869"
-    },
-    {
-        "name": "exceed_material",
-        "file": "exceed_material_mst.dat",
-        "version": 24,
-        "hash": "68ddf1c0f437c0269b388065ed03774e96df799fdc96f6e6608a2e27a7d7b55e"
-    },
-    {
-        "name": "select_gacha_banner",
-        "file": "select_gacha_banner_mst.dat",
-        "version": 40,
-        "hash": "46fbfb5d4d9ff36a377a58f92c389811fb84c4c584ec9f3b5b35e60b34b79c49"
-    },
-    {
-        "name": "other_movie",
-        "file": "other_movie_mst.dat",
-        "version": 168,
-        "hash": "54e7dc85a1def37fbc5d92c9b2da911b58fd38c49407b43a4f847113bf845d2a"
-    },
-    {
-        "name": "weekly_mission",
-        "file": "weekly_mission_mst.dat",
-        "version": 15,
-        "hash": "6c4454d60da60343babe75528ca88d39b664de9fd294cc77eb367d78e854340f"
-    },
-    {
-        "name": "real_goods",
-        "file": "real_goods_mst.dat",
-        "version": 160,
-        "hash": "f4a74d66eaa0324ac4f901323b357fdeea58dc2fe1972ae2e781689adc1dbfac"
-    },
-    {
-        "name": "music",
-        "file": "music_mst.dat",
-        "version": 292,
-        "hash": "2715f87e547f806d7a808467ef204946c3bb76f65f4256c0c4ce4669f557730e"
-    },
-    {
-        "name": "live_shop",
-        "file": "live_shop_mst.dat",
-        "version": 22,
-        "hash": "5e7b8be65363f9d6802e0e789fee97cdfcd25dff1276d86bc52329d2a842251d"
-    },
-    {
-        "name": "event_item",
-        "file": "event_item_mst.dat",
-        "version": 193,
-        "hash": "e0fc77341f4abfc4c4415b2811141421824937ff95c49833cf2d86d7d1997e63"
-    },
-    {
-        "name": "skill_notes_judge",
-        "file": "skill_notes_judge_mst.dat",
-        "version": 6,
-        "hash": "08ad523af681e58e0c196bd8016d38123d7cdc98bc7bbc2ddcf2f793e1cd67be"
-    },
-    {
-        "name": "popup",
-        "file": "popup_mst.dat",
-        "version": 72,
-        "hash": "b3d8b824d650acfb044efb030554b10c0256e4aa5d1c50284660977f167612b4"
-    },
-    {
-        "name": "dearness_level",
-        "file": "dearness_level_mst.dat",
-        "version": 4,
-        "hash": "86adf63a9a3449064a730fc735f2416fdb9de408af9aacccbcc37c608da0e671"
-    },
-    {
-        "name": "event_item_shop",
-        "file": "event_item_shop_mst.dat",
-        "version": 209,
-        "hash": "9a770e84a6969f46d831164d9812efb6e9563181824f71e27923f62f55da3b7c"
-    },
-    {
-        "name": "focus_movie",
-        "file": "focus_movie_mst.dat",
-        "version": 333,
-        "hash": "76e7fece915d0978fd4757cbf96b4d37c6bc87749b746d492cf099518e084f42"
-    },
-    {
-        "name": "live_bg",
-        "file": "live_bg_mst.dat",
-        "version": 266,
-        "hash": "4d4d4aa55fa4c33f4ccc29f39530b4038daa4ce50db4b6febeafa784d0dc4801"
+        "name": "event_banner",
+        "file": "event_banner_mst.dat",
+        "version": 252,
+        "hash": "c0a9a3790b274486986ee24678aba18a24685c677b2212304d0639a6757c1e8c"
     },
     {
         "name": "trade_gacha",
@@ -438,16 +36,52 @@
         "hash": "9bbff928bd8da8a44a1a301c53eaf27e467554572d2a5e7ec91f102d47889e71"
     },
     {
-        "name": "exchange_banner",
-        "file": "exchange_banner_mst.dat",
-        "version": 30,
-        "hash": "830eb0784c8400e4e1aaea2d3d67bf9f77310860e0ea8c24a88759a0210eb68a"
+        "name": "focus_movie",
+        "file": "focus_movie_mst.dat",
+        "version": 333,
+        "hash": "76e7fece915d0978fd4757cbf96b4d37c6bc87749b746d492cf099518e084f42"
     },
     {
-        "name": "unit_level",
-        "file": "unit_level_mst.dat",
-        "version": 18,
-        "hash": "ede2a97c931c43335f72963da57ced0225d61d241bc467603a78b37237484ba2"
+        "name": "general_mission",
+        "file": "general_mission_mst.dat",
+        "version": 42,
+        "hash": "1b296323e5e4f8ca5d5b7a9a240b64348c8fcf826e0f657ed88baa622a432df2"
+    },
+    {
+        "name": "highscore_ranking",
+        "file": "highscore_ranking_mst.dat",
+        "version": 218,
+        "hash": "f69c5257d0f4b2a68c9d32457af07fc51dde5d221f171e0d7a97467a9d83c0a3"
+    },
+    {
+        "name": "event_dec_lp",
+        "file": "event_dec_lp_mst.dat",
+        "version": 17,
+        "hash": "7ba4316c683fb20e74d1dfaa37d613d62cb4c66f7e25a6b236694bfa6585795b"
+    },
+    {
+        "name": "campaign",
+        "file": "campaign_mst.dat",
+        "version": 136,
+        "hash": "9f3731d5e91f09182f547914cd0c3e8bbe545405c651a1982071f31033b164a1"
+    },
+    {
+        "name": "gacha_ticket",
+        "file": "gacha_ticket_mst.dat",
+        "version": 208,
+        "hash": "733097e45b18a9bdf2462dc6120f26263921bbaf0b2700fa28bc5d3e67c7ca06"
+    },
+    {
+        "name": "grow_item",
+        "file": "grow_item_mst.dat",
+        "version": 5,
+        "hash": "dcd9c1acd0b5ff2624a7a82fa5a25698bc0fc3a724104ba007b096acb596cf76"
+    },
+    {
+        "name": "resource",
+        "file": "resource_mst.dat",
+        "version": 1177,
+        "hash": "81cff77df0ba13479005fbfae93428704ea121399333439b345b94544297edf3"
     },
     {
         "name": "dispatch_stage_update",
@@ -456,10 +90,10 @@
         "hash": "038a0a4bea9f896dee2a38460f1cfb90b7edc50b0f2439b19895314b335e0eef"
     },
     {
-        "name": "splash",
-        "file": "splash_mst.dat",
-        "version": 41,
-        "hash": "ca5db62514107f457c763263aab8c75241e9062cc31e589b10ab282d3907ecd5"
+        "name": "dearness_level",
+        "file": "dearness_level_mst.dat",
+        "version": 4,
+        "hash": "86adf63a9a3449064a730fc735f2416fdb9de408af9aacccbcc37c608da0e671"
     },
     {
         "name": "girl_reward",
@@ -468,22 +102,166 @@
         "hash": "630edf8b1b60e3e443309018716cd913efe88195a9249ae30270f7e58d0473ca"
     },
     {
+        "name": "event_item_shop",
+        "file": "event_item_shop_mst.dat",
+        "version": 210,
+        "hash": "872c1e0158ec9feb6bc6e2a12ff4fe2278d807ddc3235dd27aca447618edc944"
+    },
+    {
+        "name": "define",
+        "file": "define_mst.dat",
+        "version": 56,
+        "hash": "334777c42ea24ab8a7d0e413c07d02a30ee3551a334eb7c21fc7d24b1ed144e9"
+    },
+    {
+        "name": "gift_box_gacha",
+        "file": "gift_box_gacha_mst.dat",
+        "version": 15,
+        "hash": "9fdbd329c463bdcd96eb52c9a9b2a398d830ba3c342e796768738310ed2bcc27"
+    },
+    {
+        "name": "gacha_free_campaign",
+        "file": "gacha_free_campaign_mst.dat",
+        "version": 134,
+        "hash": "09c16b339b012ac047ebea2eb0a4d629294bcb40afb08cc33219619a03e07378"
+    },
+    {
+        "name": "unit_evo_material",
+        "file": "unit_evo_material_mst.dat",
+        "version": 6,
+        "hash": "01361c7cd58b08ef45f19edb067c880885dc2b474b5d8130656f44bb757c4a8a"
+    },
+    {
+        "name": "live_bg",
+        "file": "live_bg_mst.dat",
+        "version": 268,
+        "hash": "ceef791840af876fe283d221d24229e7b2c9f277dd21d86a5b380fe3bf24a9d4"
+    },
+    {
+        "name": "weekly_mission",
+        "file": "weekly_mission_mst.dat",
+        "version": 15,
+        "hash": "6c4454d60da60343babe75528ca88d39b664de9fd294cc77eb367d78e854340f"
+    },
+    {
+        "name": "live",
+        "file": "live_mst.dat",
+        "version": 778,
+        "hash": "1d9eac6a57b65e04aefc497871b67faac35bd2e3445e7458c15da6b8885188e6"
+    },
+    {
+        "name": "player_level",
+        "file": "player_level_mst.dat",
+        "version": 21,
+        "hash": "432af38c196eb40cff503f149d7be08e2c4399698650e1be8bee80535aaafe86"
+    },
+    {
+        "name": "gacha_bonus",
+        "file": "gacha_bonus_mst.dat",
+        "version": 265,
+        "hash": "5555f5c1d9779ff2801bccad310365cb24efec009375557285cf6cf298d08d98"
+    },
+    {
+        "name": "home_bg",
+        "file": "home_bg_mst.dat",
+        "version": 60,
+        "hash": "f3bbfa58d0ba92b6d54621a56a4c0cb1a9b180053716047c00c0a9b76577b1b7"
+    },
+    {
+        "name": "home_photo",
+        "file": "home_photo_mst.dat",
+        "version": 252,
+        "hash": "c96ca68f661d286dc0ead986176ca96ee30ab1976ead3dafa71b212327908976"
+    },
+    {
+        "name": "music",
+        "file": "music_mst.dat",
+        "version": 294,
+        "hash": "3a81064a16e30fa03963c4ced765afe4790f93e0fba43c88a2806098fae6a7e5"
+    },
+    {
+        "name": "event_item",
+        "file": "event_item_mst.dat",
+        "version": 194,
+        "hash": "d00684a78f1df03b80ef2d035fabf8c0e8f2b2bc5d82f686921002873b9aefc8"
+    },
+    {
+        "name": "item_exchange",
+        "file": "item_exchange_mst.dat",
+        "version": 23,
+        "hash": "2f8e5e42b943944aa07b347076d3bda6a6bd6d32d6ba66a7a95f296a2549fa99"
+    },
+    {
+        "name": "splash",
+        "file": "splash_mst.dat",
+        "version": 43,
+        "hash": "7ad4133a0805ab466d625c27bcfb6c97e36686e95e0ecd149277d5ceef6e5045"
+    },
+    {
+        "name": "live_campaign",
+        "file": "live_campaign_mst.dat",
+        "version": 125,
+        "hash": "2666751bd36b12fba66af635088ef3b23ad72ffdd996b0fd847a64abeed2e2b5"
+    },
+    {
+        "name": "unit_rarity",
+        "file": "unit_rarity_mst.dat",
+        "version": 6,
+        "hash": "334801361695a08c4937ea0b989389026631a7a5dd336e5ae215d3570607d37d"
+    },
+    {
+        "name": "unit_exceed_parameter",
+        "file": "unit_exceed_parameter_mst.dat",
+        "version": 11,
+        "hash": "9754876c779cc5f85bd6a929aadf6230f1b96dfb82967604e1d857747237b8a9"
+    },
+    {
+        "name": "real_goods",
+        "file": "real_goods_mst.dat",
+        "version": 161,
+        "hash": "8ace347a87b0b197c890bc4d20d0d1485b29718fdf2025df43ee8ca6781492a7"
+    },
+    {
+        "name": "highscore_ranking_trophy",
+        "file": "highscore_ranking_trophy_mst.dat",
+        "version": 186,
+        "hash": "d74be534e2ca456870774cdd72a5ee7ae87096789dd631c36571886e62519a3e"
+    },
+    {
+        "name": "home_banner",
+        "file": "home_banner_mst.dat",
+        "version": 488,
+        "hash": "9e5e48f3f5f6d9a958d44bdb7d084f0f00698eb15fa9ab7b5d28b882c9ffd34e"
+    },
+    {
+        "name": "active_skill",
+        "file": "active_skill_mst.dat",
+        "version": 57,
+        "hash": "5258e60f600fcd5b07ad0da6d42db4f9a5c17244bbc1beeaca69540474f57639"
+    },
+    {
         "name": "beginner_mission",
         "file": "beginner_mission_mst.dat",
         "version": 4,
         "hash": "c1c30abc1874e0d4a9f8608e3eeed4fd7f11c8da57bd6b236a17a23a9388a718"
     },
     {
-        "name": "unit_exchange_ticket",
-        "file": "unit_exchange_ticket_mst.dat",
-        "version": 54,
-        "hash": "3185c764aee2b203ded83f920ab2c0c8d5187c757c8a05319aba68b4fbdc4d09"
+        "name": "invite_campaign",
+        "file": "invite_campaign_mst.dat",
+        "version": 10,
+        "hash": "85da90eb16e8a441f1b4b6e7e6ca65ae75d400bce4bbd8e519fce1cc8883d147"
     },
     {
-        "name": "event_banner",
-        "file": "event_banner_mst.dat",
-        "version": 251,
-        "hash": "0d2006d4780071f4fe4872e6ecb4273bac5d13adf53f95a86056bea9257ff107"
+        "name": "rank_reward",
+        "file": "rank_reward_mst.dat",
+        "version": 18,
+        "hash": "2b4ca9e1abe4cb98e58cd64864f5d5010a2e03197a3c83db830a0d2317bb2285"
+    },
+    {
+        "name": "mission_live_clear_terms",
+        "file": "mission_live_clear_terms_mst.dat",
+        "version": 175,
+        "hash": "88864a386936c298cc04e60978ca7b2159df690119ae6551573c4ab20fa3eda9"
     },
     {
         "name": "login_bonus",
@@ -492,16 +270,22 @@
         "hash": "dc3386991767d741b147b2b4ce99f131647b2eafe07345275bf9d6a4312853c1"
     },
     {
-        "name": "lineage_level",
-        "file": "lineage_level_mst.dat",
-        "version": 6,
-        "hash": "4832e6da1cae12083c5c13311abb449b799217accb0f9151e884f5cddb6042b1"
+        "name": "title",
+        "file": "title_mst.dat",
+        "version": 221,
+        "hash": "06719492c14c09cc85d6b6c8e8b6570b38d6615c38abfa7935486d8b02e11f2d"
     },
     {
-        "name": "exceed_reward",
-        "file": "exceed_reward_mst.dat",
-        "version": 119,
-        "hash": "19af9edec7eb82ed9e58f7ec5654cd897ab1c4c48b0fa2f0ca90f07351791708"
+        "name": "reward_movie",
+        "file": "reward_movie_mst.dat",
+        "version": 275,
+        "hash": "dcfcc51cfeb7c3150757b72266df638554d8bc940fe7b7070f7f56f8e8b485cb"
+    },
+    {
+        "name": "unit_exchange",
+        "file": "unit_exchange_mst.dat",
+        "version": 118,
+        "hash": "b00b6b1c5935027458b4d792aeed0e6282c408efdb4af70f2f0dd5f1c55cf728"
     },
     {
         "name": "evo_material",
@@ -510,10 +294,202 @@
         "hash": "90449de5496e36b9248f0504c3789d1f29a925f20fd0a78e95eb55d741f4acf7"
     },
     {
+        "name": "path",
+        "file": "path_mst.dat",
+        "version": 35,
+        "hash": "3f3dc3ef6512540152a4bb4aba114b3e7f90ff191f769927eb0532a444b842ec"
+    },
+    {
+        "name": "exchange_banner",
+        "file": "exchange_banner_mst.dat",
+        "version": 30,
+        "hash": "830eb0784c8400e4e1aaea2d3d67bf9f77310860e0ea8c24a88759a0210eb68a"
+    },
+    {
+        "name": "exceed_reward",
+        "file": "exceed_reward_mst.dat",
+        "version": 120,
+        "hash": "0f1256522e69c31756668afea4115a235c2cf3571ecf88a33cbccc2dd5858c9c"
+    },
+    {
+        "name": "item_shop",
+        "file": "item_shop_mst.dat",
+        "version": 155,
+        "hash": "9cce1fa4674ec88f4abefa893ff3b715e8fb54bb774ae62cb9917de67fa7e0c6"
+    },
+    {
+        "name": "unit_movie",
+        "file": "unit_movie_mst.dat",
+        "version": 107,
+        "hash": "cc877cc709b836fbf98d1d154c7d5858c9a95f3f4e82d42399b3b2039ea57e8d"
+    },
+    {
+        "name": "mix_material",
+        "file": "mix_material_mst.dat",
+        "version": 16,
+        "hash": "b817bd44ce934e02aca35ca72ed1e4361abeaa0e0b6290088fc9e7179e4f2d14"
+    },
+    {
+        "name": "exchange",
+        "file": "exchange_mst.dat",
+        "version": 27,
+        "hash": "f32e490fcef1ac0163ac6921cdc3f75d734a6825ca45fb40927ca3af3a41716d"
+    },
+    {
+        "name": "dispatch",
+        "file": "dispatch_mst.dat",
+        "version": 10,
+        "hash": "83a61ae8d2f26f04ce7391d49c8e6a7334208932edf44787b180b30a22376937"
+    },
+    {
+        "name": "entry_event_exchange",
+        "file": "entry_event_exchange_mst.dat",
+        "version": 6,
+        "hash": "69e681dd55dd43d34492fde000e753eea315081521371b87d238efc7a41f2ec4"
+    },
+    {
+        "name": "exceed_material",
+        "file": "exceed_material_mst.dat",
+        "version": 24,
+        "hash": "68ddf1c0f437c0269b388065ed03774e96df799fdc96f6e6608a2e27a7d7b55e"
+    },
+    {
+        "name": "synergy",
+        "file": "synergy_mst.dat",
+        "version": 31,
+        "hash": "e19142ffc7950e73c8a483d74476eeb089a5ccb766d474437a6a4f6bfa8be86e"
+    },
+    {
         "name": "event",
         "file": "event_mst.dat",
-        "version": 590,
-        "hash": "2ca90d3d0ac82c978e902245865781d0abc261a9982363aceabc1950ceb7c86e"
+        "version": 593,
+        "hash": "08cce511fda4f9871a4b5955a2dad36a395847a4d066ac2b62308cafbbdfb833"
+    },
+    {
+        "name": "notes_rate",
+        "file": "notes_rate_mst.dat",
+        "version": 10,
+        "hash": "8ffaa91294ae780a0412bc097079c1de3e1b06691a69171dd78069f2451b862b"
+    },
+    {
+        "name": "dispatch_event_location",
+        "file": "dispatch_event_location_mst.dat",
+        "version": 5,
+        "hash": "6a2a0730639957767e3f9c1b8dbe857d6a2fbe2c1fb7a53f7cd7c9d7606506ac"
+    },
+    {
+        "name": "gacha",
+        "file": "gacha_mst.dat",
+        "version": 863,
+        "hash": "74e83a35cdbf837db5ad8a333a00a9a21b755a890437a0906a0fab8a2b9d12bf"
+    },
+    {
+        "name": "daily_mission",
+        "file": "daily_mission_mst.dat",
+        "version": 20,
+        "hash": "734e7661a1e07310e68cd44ff04e991f0c93d9be00f7f71cecbaf3556c2ea40a"
+    },
+    {
+        "name": "center_effect",
+        "file": "center_effect_mst.dat",
+        "version": 52,
+        "hash": "e1b59f85b776a43d007dcab3e872b82ca86aa42309bc24d2a8b8f2e435294987"
+    },
+    {
+        "name": "girl",
+        "file": "girl_mst.dat",
+        "version": 86,
+        "hash": "93914918f76bde116fdf61e6be18793a4acdf569743d91997ebfb504fe0de5d8"
+    },
+    {
+        "name": "piece",
+        "file": "piece_mst.dat",
+        "version": 10,
+        "hash": "f3d7b86cf0c95db637ae7c8ed082b2071b8a7200c52e1c24ded3241f4c75574d"
+    },
+    {
+        "name": "select_gacha_banner",
+        "file": "select_gacha_banner_mst.dat",
+        "version": 40,
+        "hash": "46fbfb5d4d9ff36a377a58f92c389811fb84c4c584ec9f3b5b35e60b34b79c49"
+    },
+    {
+        "name": "lineage_level",
+        "file": "lineage_level_mst.dat",
+        "version": 6,
+        "hash": "4832e6da1cae12083c5c13311abb449b799217accb0f9151e884f5cddb6042b1"
+    },
+    {
+        "name": "shine_point_reward",
+        "file": "shine_point_reward_mst.dat",
+        "version": 117,
+        "hash": "f3e809b8565d936ce7b58d7d1d8b4562166b839aa07f80577bf77bf770739b1d"
+    },
+    {
+        "name": "schedule",
+        "file": "schedule_mst.dat",
+        "version": 285,
+        "hash": "1e49c7022cf7754adf57d4c47c21fcd92b77d506e8cbdac8e776313acf0220e3"
+    },
+    {
+        "name": "other_movie",
+        "file": "other_movie_mst.dat",
+        "version": 168,
+        "hash": "54e7dc85a1def37fbc5d92c9b2da911b58fd38c49407b43a4f847113bf845d2a"
+    },
+    {
+        "name": "gacha_mile_exchange",
+        "file": "gacha_mile_exchange_mst.dat",
+        "version": 113,
+        "hash": "a42a548d54cb8be73d1635ff1710e25ce172ac42dc6ae614a148468968abb583"
+    },
+    {
+        "name": "event_mission",
+        "file": "event_mission_mst.dat",
+        "version": 115,
+        "hash": "0b4d977fea467eb718f74a89c439779867a36312c6652a9054287616564b575b"
+    },
+    {
+        "name": "scenario",
+        "file": "scenario_mst.dat",
+        "version": 186,
+        "hash": "10977b2435d4a0c0aaef9d6afdb2752546c31bce7648f5d172d5c550686093fb"
+    },
+    {
+        "name": "popup",
+        "file": "popup_mst.dat",
+        "version": 72,
+        "hash": "b3d8b824d650acfb044efb030554b10c0256e4aa5d1c50284660977f167612b4"
+    },
+    {
+        "name": "skill_notes_judge",
+        "file": "skill_notes_judge_mst.dat",
+        "version": 6,
+        "hash": "08ad523af681e58e0c196bd8016d38123d7cdc98bc7bbc2ddcf2f793e1cd67be"
+    },
+    {
+        "name": "shine_point_ranking_reward",
+        "file": "shine_point_ranking_reward_mst.dat",
+        "version": 123,
+        "hash": "c4cca87ce111339c6ae569a7e4b4abefa75d4624bece6a909038b91650829239"
+    },
+    {
+        "name": "item",
+        "file": "item_mst.dat",
+        "version": 22,
+        "hash": "25b05680dbf644a3c7584d431bcb54eaaa40500089ce722dc618125152865dac"
+    },
+    {
+        "name": "entry_event",
+        "file": "entry_event_mst.dat",
+        "version": 67,
+        "hash": "e88020bd85333f1e31f9ae726992961af625fc6d2cc30452c3579dfa89e8189d"
+    },
+    {
+        "name": "unit_level",
+        "file": "unit_level_mst.dat",
+        "version": 18,
+        "hash": "ede2a97c931c43335f72963da57ced0225d61d241bc467603a78b37237484ba2"
     },
     {
         "name": "event_section",
@@ -522,15 +498,39 @@
         "hash": "962fc928a30dbd9860e494b44fc4106653e06f089e3724c627cd682f634f00d0"
     },
     {
-        "name": "path",
-        "file": "path_mst.dat",
-        "version": 35,
-        "hash": "3f3dc3ef6512540152a4bb4aba114b3e7f90ff191f769927eb0532a444b842ec"
+        "name": "special_mission",
+        "file": "special_mission_mst.dat",
+        "version": 448,
+        "hash": "a839d6fe644484ea5632c3bbd8efe9251a9f0ceb7f3f68669a19cb1d907a0e27"
     },
     {
-        "name": "highscore_ranking_trophy",
-        "file": "highscore_ranking_trophy_mst.dat",
-        "version": 185,
-        "hash": "1a6d7e9547a085f917f0dbfc853d36fb2f2f9837458f6e8d20f8443d89bccff8"
+        "name": "event_gacha",
+        "file": "event_gacha_mst.dat",
+        "version": 21,
+        "hash": "15bab6f71f9d3d72fa5db82c4689633d9c5d6b36566a635b467349371a150208"
+    },
+    {
+        "name": "encore_appear",
+        "file": "encore_appear_mst.dat",
+        "version": 5,
+        "hash": "1195fe3db25101669a4c7f46d610424e22ce4525656f848d7d29a88223199207"
+    },
+    {
+        "name": "live_tag",
+        "file": "live_tag_mst.dat",
+        "version": 1,
+        "hash": "42310d99fc31926ae2a404c8f1e8aef0168fc8a2c31bd28cfe7ec9a838060801"
+    },
+    {
+        "name": "live_shop",
+        "file": "live_shop_mst.dat",
+        "version": 22,
+        "hash": "5e7b8be65363f9d6802e0e789fee97cdfcd25dff1276d86bc52329d2a842251d"
+    },
+    {
+        "name": "event_selectable_girl",
+        "file": "event_selectable_girl_mst.dat",
+        "version": 192,
+        "hash": "60ecdadeef847d773a7aeb988492500d831206a34ed982aab22ab62844419338"
     }
 ]

@@ -2689,5 +2689,14 @@
         "start_date": 1795154400,
         "end_date": 1796277599,
         "priority": 299
+    },
+    {
+        "banner_id": 400300,
+        "banner_type": 2,
+        "banner_value": "event",
+        "resource_sub_id": 300,
+        "start_date": 1796277600,
+        "end_date": 1797400799,
+        "priority": 300
     }
 ]

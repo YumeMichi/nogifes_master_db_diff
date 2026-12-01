@@ -4662,6 +4662,24 @@
         "live_location": "ぴあアリーナMM"
     },
     {
+        "live_bg_id": 480041,
+        "live_bg_name": "君ばかり",
+        "live_bg_type": 1,
+        "music_id": 480040,
+        "live_name": "真夏の全国ツアー2026",
+        "live_date": "2026年8月20日",
+        "live_location": "明治神宮野球場"
+    },
+    {
+        "live_bg_id": 480042,
+        "live_bg_name": "君ばかり",
+        "live_bg_type": 2,
+        "music_id": 480040,
+        "live_name": "真夏の全国ツアー2026",
+        "live_date": "2026年8月20日",
+        "live_location": "明治神宮野球場"
+    },
+    {
         "live_bg_id": 10000011,
         "live_bg_name": "ワタボコリ",
         "live_bg_type": 1,
