@@ -577,7 +577,7 @@
         "paid_amount": 0,
         "paid_amount_10": 200,
         "gacha_multiple_type": 4,
-        "priority": 1920,
+        "priority": 1923,
         "use_priority": 0,
         "paid_restriction": 0,
         "restriction_value": 0,
@@ -1510,7 +1510,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2294,
+        "priority": 2298,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -2615,7 +2615,7 @@
         "paid_amount": 0,
         "paid_amount_10": 200,
         "gacha_multiple_type": 4,
-        "priority": 1921,
+        "priority": 1924,
         "use_priority": 0,
         "paid_restriction": 0,
         "restriction_value": 0,
@@ -3578,7 +3578,7 @@
         "paid_amount": 0,
         "paid_amount_10": 200,
         "gacha_multiple_type": 4,
-        "priority": 1922,
+        "priority": 1925,
         "use_priority": 0,
         "paid_restriction": 0,
         "restriction_value": 0,
@@ -4369,7 +4369,7 @@
         "paid_amount": 0,
         "paid_amount_10": 200,
         "gacha_multiple_type": 4,
-        "priority": 1923,
+        "priority": 1926,
         "use_priority": 0,
         "paid_restriction": 0,
         "restriction_value": 0,
@@ -5288,7 +5288,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2295,
+        "priority": 2299,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -5343,7 +5343,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2296,
+        "priority": 2300,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -5426,7 +5426,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2297,
+        "priority": 2301,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -8172,7 +8172,7 @@
         "paid_amount": 0,
         "paid_amount_10": 200,
         "gacha_multiple_type": 4,
-        "priority": 1924,
+        "priority": 1927,
         "use_priority": 0,
         "paid_restriction": 0,
         "restriction_value": 0,
@@ -8662,7 +8662,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2298,
+        "priority": 2302,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -9190,7 +9190,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2299,
+        "priority": 2303,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -9267,7 +9267,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2300,
+        "priority": 2304,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -9350,7 +9350,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2301,
+        "priority": 2305,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -9433,7 +9433,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2302,
+        "priority": 2306,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -9522,7 +9522,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2303,
+        "priority": 2307,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -9599,7 +9599,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2304,
+        "priority": 2308,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -10116,7 +10116,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 1977,
+        "priority": 1980,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -10180,7 +10180,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 1976,
+        "priority": 1979,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -10467,7 +10467,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2306,
+        "priority": 2310,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -10556,7 +10556,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2305,
+        "priority": 2309,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -10639,7 +10639,7 @@
         "paid_amount": 0,
         "paid_amount_10": 200,
         "gacha_multiple_type": 4,
-        "priority": 1925,
+        "priority": 1928,
         "use_priority": 0,
         "paid_restriction": 0,
         "restriction_value": 0,
@@ -28489,7 +28489,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2307,
+        "priority": 2311,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -33928,7 +33928,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2308,
+        "priority": 2312,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -34005,7 +34005,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2309,
+        "priority": 2313,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -34840,7 +34840,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2310,
+        "priority": 2314,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -34923,7 +34923,7 @@
         "paid_amount": 6,
         "paid_amount_10": 0,
         "gacha_multiple_type": 2,
-        "priority": 2311,
+        "priority": 2315,
         "use_priority": 0,
         "paid_restriction": 2,
         "restriction_value": 1,
@@ -34986,6 +34986,536 @@
             },
             {
                 "unit_id": 116390
+            }
+        ],
+        "mission_unit_data": [],
+        "select_gacha_unit_data": [],
+        "unit_level_data": []
+    },
+    {
+        "gacha_id": 2328,
+        "gacha_name": "最後に階段を駆け上がったのはいつだ？[A]",
+        "gacha_type": 2,
+        "amount": 20,
+        "paid_amount": 6,
+        "paid_amount_10": 0,
+        "gacha_multiple_type": 2,
+        "priority": 1772,
+        "use_priority": 0,
+        "paid_restriction": 2,
+        "restriction_value": 1,
+        "paid_restriction_10": 0,
+        "restriction_value_10": 0,
+        "restriction_10_group_id": 0,
+        "start_date": 1797228000,
+        "end_date": 1798430399,
+        "term_display": 1,
+        "gacha_bonus_id": 2328,
+        "loop_flag": 1,
+        "movie_resource_id": 2328,
+        "logo_flag": 1,
+        "catchphrase_flag": 0,
+        "bg_line_flag": 0,
+        "bg_frame_flag": 0,
+        "description": "",
+        "display_data": [],
+        "ticket_exchange_unit_data": [],
+        "pickup_data": [
+            {
+                "unit_id": 141160
+            },
+            {
+                "unit_id": 141220
+            },
+            {
+                "unit_id": 141230
+            },
+            {
+                "unit_id": 141240
+            },
+            {
+                "unit_id": 141280
+            },
+            {
+                "unit_id": 141300
+            },
+            {
+                "unit_id": 141340
+            },
+            {
+                "unit_id": 141380
+            },
+            {
+                "unit_id": 141410
+            },
+            {
+                "unit_id": 141470
+            },
+            {
+                "unit_id": 141480
+            },
+            {
+                "unit_id": 141490
+            },
+            {
+                "unit_id": 141550
+            },
+            {
+                "unit_id": 141560
+            },
+            {
+                "unit_id": 141570
+            },
+            {
+                "unit_id": 141610
+            },
+            {
+                "unit_id": 141630
+            },
+            {
+                "unit_id": 141670
+            },
+            {
+                "unit_id": 141710
+            },
+            {
+                "unit_id": 141740
+            },
+            {
+                "unit_id": 141800
+            },
+            {
+                "unit_id": 141810
+            }
+        ],
+        "mission_unit_data": [],
+        "select_gacha_unit_data": [],
+        "unit_level_data": []
+    },
+    {
+        "gacha_id": 2329,
+        "gacha_name": "最後に階段を駆け上がったのはいつだ？[B]",
+        "gacha_type": 2,
+        "amount": 20,
+        "paid_amount": 6,
+        "paid_amount_10": 0,
+        "gacha_multiple_type": 2,
+        "priority": 1771,
+        "use_priority": 0,
+        "paid_restriction": 2,
+        "restriction_value": 1,
+        "paid_restriction_10": 0,
+        "restriction_value_10": 0,
+        "restriction_10_group_id": 0,
+        "start_date": 1797228000,
+        "end_date": 1798430399,
+        "term_display": 1,
+        "gacha_bonus_id": 2329,
+        "loop_flag": 1,
+        "movie_resource_id": 2329,
+        "logo_flag": 1,
+        "catchphrase_flag": 0,
+        "bg_line_flag": 0,
+        "bg_frame_flag": 0,
+        "description": "",
+        "display_data": [],
+        "ticket_exchange_unit_data": [],
+        "pickup_data": [
+            {
+                "unit_id": 141180
+            },
+            {
+                "unit_id": 141200
+            },
+            {
+                "unit_id": 141260
+            },
+            {
+                "unit_id": 141280
+            },
+            {
+                "unit_id": 141290
+            },
+            {
+                "unit_id": 141320
+            },
+            {
+                "unit_id": 141330
+            },
+            {
+                "unit_id": 141370
+            },
+            {
+                "unit_id": 141390
+            },
+            {
+                "unit_id": 141400
+            },
+            {
+                "unit_id": 141450
+            },
+            {
+                "unit_id": 141460
+            },
+            {
+                "unit_id": 141510
+            },
+            {
+                "unit_id": 141530
+            },
+            {
+                "unit_id": 141590
+            },
+            {
+                "unit_id": 141620
+            },
+            {
+                "unit_id": 141650
+            },
+            {
+                "unit_id": 141660
+            },
+            {
+                "unit_id": 141700
+            },
+            {
+                "unit_id": 141720
+            },
+            {
+                "unit_id": 141730
+            },
+            {
+                "unit_id": 141780
+            },
+            {
+                "unit_id": 141790
+            }
+        ],
+        "mission_unit_data": [],
+        "select_gacha_unit_data": [],
+        "unit_level_data": []
+    },
+    {
+        "gacha_id": 2330,
+        "gacha_name": "最後に階段を駆け上がったのはいつだ？[C]",
+        "gacha_type": 2,
+        "amount": 20,
+        "paid_amount": 6,
+        "paid_amount_10": 0,
+        "gacha_multiple_type": 2,
+        "priority": 1770,
+        "use_priority": 0,
+        "paid_restriction": 2,
+        "restriction_value": 1,
+        "paid_restriction_10": 0,
+        "restriction_value_10": 0,
+        "restriction_10_group_id": 0,
+        "start_date": 1797228000,
+        "end_date": 1798430399,
+        "term_display": 1,
+        "gacha_bonus_id": 2330,
+        "loop_flag": 1,
+        "movie_resource_id": 2330,
+        "logo_flag": 1,
+        "catchphrase_flag": 0,
+        "bg_line_flag": 0,
+        "bg_frame_flag": 0,
+        "description": "",
+        "display_data": [],
+        "ticket_exchange_unit_data": [],
+        "pickup_data": [
+            {
+                "unit_id": 141170
+            },
+            {
+                "unit_id": 141190
+            },
+            {
+                "unit_id": 141210
+            },
+            {
+                "unit_id": 141250
+            },
+            {
+                "unit_id": 141270
+            },
+            {
+                "unit_id": 141280
+            },
+            {
+                "unit_id": 141310
+            },
+            {
+                "unit_id": 141350
+            },
+            {
+                "unit_id": 141360
+            },
+            {
+                "unit_id": 141420
+            },
+            {
+                "unit_id": 141430
+            },
+            {
+                "unit_id": 141440
+            },
+            {
+                "unit_id": 141500
+            },
+            {
+                "unit_id": 141520
+            },
+            {
+                "unit_id": 141540
+            },
+            {
+                "unit_id": 141580
+            },
+            {
+                "unit_id": 141600
+            },
+            {
+                "unit_id": 141640
+            },
+            {
+                "unit_id": 141680
+            },
+            {
+                "unit_id": 141690
+            },
+            {
+                "unit_id": 141750
+            },
+            {
+                "unit_id": 141760
+            },
+            {
+                "unit_id": 141770
+            }
+        ],
+        "mission_unit_data": [],
+        "select_gacha_unit_data": [],
+        "unit_level_data": []
+    },
+    {
+        "gacha_id": 2331,
+        "gacha_name": "[新]SSRフェス2026 第4弾",
+        "gacha_type": 1,
+        "amount": 20,
+        "paid_amount": 6,
+        "paid_amount_10": 0,
+        "gacha_multiple_type": 2,
+        "priority": 1981,
+        "use_priority": 0,
+        "paid_restriction": 2,
+        "restriction_value": 1,
+        "paid_restriction_10": 0,
+        "restriction_value_10": 0,
+        "restriction_10_group_id": 0,
+        "start_date": 1798264800,
+        "end_date": 1798523999,
+        "term_display": 1,
+        "gacha_bonus_id": 0,
+        "loop_flag": 0,
+        "movie_resource_id": 2331,
+        "logo_flag": 1,
+        "catchphrase_flag": 0,
+        "bg_line_flag": 0,
+        "bg_frame_flag": 0,
+        "description": "",
+        "display_data": [],
+        "ticket_exchange_unit_data": [],
+        "pickup_data": [
+            {
+                "unit_id": 138170
+            },
+            {
+                "unit_id": 103220
+            },
+            {
+                "unit_id": 100550
+            },
+            {
+                "unit_id": 138180
+            },
+            {
+                "unit_id": 138190
+            },
+            {
+                "unit_id": 138200
+            },
+            {
+                "unit_id": 138210
+            },
+            {
+                "unit_id": 138220
+            },
+            {
+                "unit_id": 138230
+            },
+            {
+                "unit_id": 138240
+            }
+        ],
+        "mission_unit_data": [],
+        "select_gacha_unit_data": [],
+        "unit_level_data": []
+    },
+    {
+        "gacha_id": 2332,
+        "gacha_name": "黒見明香 BIRTHDAYガチャ",
+        "gacha_type": 6,
+        "amount": 20,
+        "paid_amount": 6,
+        "paid_amount_10": 0,
+        "gacha_multiple_type": 2,
+        "priority": 2316,
+        "use_priority": 0,
+        "paid_restriction": 2,
+        "restriction_value": 1,
+        "paid_restriction_10": 0,
+        "restriction_value_10": 0,
+        "restriction_10_group_id": 0,
+        "start_date": 1800284400,
+        "end_date": 1800543599,
+        "term_display": 1,
+        "gacha_bonus_id": 2332,
+        "loop_flag": 0,
+        "movie_resource_id": 2332,
+        "logo_flag": 1,
+        "catchphrase_flag": 0,
+        "bg_line_flag": 0,
+        "bg_frame_flag": 0,
+        "description": "",
+        "display_data": [],
+        "ticket_exchange_unit_data": [
+            {
+                "unit_id": 82110
+            },
+            {
+                "unit_id": 141100
+            },
+            {
+                "unit_id": 141110
+            },
+            {
+                "unit_id": 98340
+            },
+            {
+                "unit_id": 82400
+            },
+            {
+                "unit_id": 141120
+            },
+            {
+                "unit_id": 64600
+            },
+            {
+                "unit_id": 65700
+            }
+        ],
+        "pickup_data": [
+            {
+                "unit_id": 82110
+            },
+            {
+                "unit_id": 141100
+            },
+            {
+                "unit_id": 141110
+            },
+            {
+                "unit_id": 98340
+            },
+            {
+                "unit_id": 82400
+            },
+            {
+                "unit_id": 141120
+            },
+            {
+                "unit_id": 64600
+            },
+            {
+                "unit_id": 65700
+            }
+        ],
+        "mission_unit_data": [],
+        "select_gacha_unit_data": [],
+        "unit_level_data": []
+    },
+    {
+        "gacha_id": 2333,
+        "gacha_name": "矢田萌華 BIRTHDAYガチャ",
+        "gacha_type": 6,
+        "amount": 20,
+        "paid_amount": 6,
+        "paid_amount_10": 0,
+        "gacha_multiple_type": 2,
+        "priority": 2317,
+        "use_priority": 0,
+        "paid_restriction": 2,
+        "restriction_value": 1,
+        "paid_restriction_10": 0,
+        "restriction_value_10": 0,
+        "restriction_10_group_id": 0,
+        "start_date": 1800975600,
+        "end_date": 1801234799,
+        "term_display": 1,
+        "gacha_bonus_id": 2333,
+        "loop_flag": 0,
+        "movie_resource_id": 2333,
+        "logo_flag": 1,
+        "catchphrase_flag": 0,
+        "bg_line_flag": 0,
+        "bg_frame_flag": 0,
+        "description": "",
+        "display_data": [],
+        "ticket_exchange_unit_data": [
+            {
+                "unit_id": 116230
+            },
+            {
+                "unit_id": 141130
+            },
+            {
+                "unit_id": 141140
+            },
+            {
+                "unit_id": 126660
+            },
+            {
+                "unit_id": 116340
+            },
+            {
+                "unit_id": 141150
+            },
+            {
+                "unit_id": 116450
+            }
+        ],
+        "pickup_data": [
+            {
+                "unit_id": 116230
+            },
+            {
+                "unit_id": 141130
+            },
+            {
+                "unit_id": 141140
+            },
+            {
+                "unit_id": 126660
+            },
+            {
+                "unit_id": 116340
+            },
+            {
+                "unit_id": 141150
+            },
+            {
+                "unit_id": 116450
             }
         ],
         "mission_unit_data": [],

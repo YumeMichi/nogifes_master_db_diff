@@ -4503,6 +4503,30 @@
         "arranger": "鎌田 瑞輝"
     },
     {
+        "music_id": 480010,
+        "music_name": "最後に階段を駆け上がったのはいつだ？",
+        "music_name_kana": "さいごにかいだんをかけあがったのはいつだ？",
+        "search_word": [
+            {
+                "word": "表題曲"
+            },
+            {
+                "word": "さいかけ"
+            },
+            {
+                "word": "最駆け"
+            }
+        ],
+        "music_type": 1,
+        "center_girl_id": 104,
+        "release_date": 2026040801,
+        "music_length": 199,
+        "information": "すごく良い曲だよー",
+        "lyricist": "秋元 康",
+        "composer": "古川 貴浩",
+        "arranger": "古川 貴浩"
+    },
+    {
         "music_id": 480020,
         "music_name": "愛って羨ましい",
         "music_name_kana": "あいってうらやましい",

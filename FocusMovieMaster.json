@@ -23893,8 +23893,8 @@
         "live_date_unixtime": 1752591600,
         "live_location": "大阪城ホール",
         "start_date": 1764514800,
-        "high_quality": 0,
-        "high_quality_start_date": 1924959599
+        "high_quality": 1,
+        "high_quality_start_date": 1797228000
     },
     {
         "focus_movie_id": 1200,
@@ -23913,8 +23913,8 @@
         "live_date_unixtime": 1752591600,
         "live_location": "大阪城ホール",
         "start_date": 1764514800,
-        "high_quality": 0,
-        "high_quality_start_date": 1924959599
+        "high_quality": 1,
+        "high_quality_start_date": 1797228000
     },
     {
         "focus_movie_id": 1201,
@@ -23933,8 +23933,8 @@
         "live_date_unixtime": 1752591600,
         "live_location": "大阪城ホール",
         "start_date": 1765638000,
-        "high_quality": 0,
-        "high_quality_start_date": 1924959599
+        "high_quality": 1,
+        "high_quality_start_date": 1797228000
     },
     {
         "focus_movie_id": 1202,
@@ -23953,8 +23953,8 @@
         "live_date_unixtime": 1752678000,
         "live_location": "大阪城ホール",
         "start_date": 1765951200,
-        "high_quality": 0,
-        "high_quality_start_date": 1924959599
+        "high_quality": 1,
+        "high_quality_start_date": 1797228000
     },
     {
         "focus_movie_id": 1203,
@@ -24013,8 +24013,8 @@
         "live_date_unixtime": 1752678000,
         "live_location": "大阪城ホール",
         "start_date": 1765951200,
-        "high_quality": 0,
-        "high_quality_start_date": 1924959599
+        "high_quality": 1,
+        "high_quality_start_date": 1797228000
     },
     {
         "focus_movie_id": 1206,
@@ -25153,8 +25153,8 @@
         "live_date_unixtime": 1752678000,
         "live_location": "大阪城ホール",
         "start_date": 1781848800,
-        "high_quality": 0,
-        "high_quality_start_date": 1924959599
+        "high_quality": 1,
+        "high_quality_start_date": 1797228000
     },
     {
         "focus_movie_id": 1263,
@@ -25633,8 +25633,8 @@
         "live_date_unixtime": 1752591600,
         "live_location": "大阪城ホール",
         "start_date": 1785564000,
-        "high_quality": 0,
-        "high_quality_start_date": 1924959599
+        "high_quality": 1,
+        "high_quality_start_date": 1797228000
     },
     {
         "focus_movie_id": 1287,
@@ -26073,6 +26073,26 @@
         "live_date_unixtime": 1771772400,
         "live_location": "有明アリーナ",
         "start_date": 1795154400,
+        "high_quality": 0,
+        "high_quality_start_date": 1924959599
+    },
+    {
+        "focus_movie_id": 1309,
+        "focus_movie_name": "最後に階段を駆け上がったのはいつだ？",
+        "unit_data": [
+            {
+                "unit_id": 141820
+            },
+            {
+                "unit_id": 141821
+            }
+        ],
+        "music_id": 480010,
+        "live_name": "真夏の全国ツアー2026",
+        "live_date": "2026年7月15日",
+        "live_date_unixtime": 1784041200,
+        "live_location": "大阪城ホール",
+        "start_date": 1798297200,
         "high_quality": 0,
         "high_quality_start_date": 1924959599
     }

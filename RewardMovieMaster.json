@@ -49127,5 +49127,39 @@
                 "movie_get_type": 1
             }
         ]
+    },
+    {
+        "reward_movie_id": 2973,
+        "reward_movie_name": "14th YEAR BIRTHDAY LIVE<br />最後に階段を駆け上がったのはいつだ？ SPライブMOVIE",
+        "reward_movie_name_kana": "ふぉーてぃーんすいやーばーすでーらいぶ　さいごにかいだんをかけあがったのはいつだ？　すぺしゃるらいぶむーびー",
+        "movie_type": 3,
+        "start_date": 1797400800,
+        "unit_data": [
+            {
+                "unit_id": 141840,
+                "movie_get_type": 1
+            },
+            {
+                "unit_id": 141841,
+                "movie_get_type": 1
+            }
+        ]
+    },
+    {
+        "reward_movie_id": 2974,
+        "reward_movie_name": "オフショット撮影チャレンジ！<br />Photo by Renka Iwamoto",
+        "reward_movie_name_kana": "おふしょっとさつえいちゃれんじ　ふぉと　ばい　れんか　いわもと",
+        "movie_type": 1,
+        "start_date": 1797400800,
+        "unit_data": [
+            {
+                "unit_id": 141910,
+                "movie_get_type": 1
+            },
+            {
+                "unit_id": 141911,
+                "movie_get_type": 1
+            }
+        ]
     }
 ]

@@ -7408,5 +7408,35 @@
         "target_event_id": 301,
         "type": 1,
         "special_bonus_rate": 1000
+    },
+    {
+        "trophy_id": 1236,
+        "target_event_id": 302,
+        "type": 5,
+        "special_bonus_rate": 10000
+    },
+    {
+        "trophy_id": 1237,
+        "target_event_id": 302,
+        "type": 4,
+        "special_bonus_rate": 7000
+    },
+    {
+        "trophy_id": 1238,
+        "target_event_id": 302,
+        "type": 3,
+        "special_bonus_rate": 4000
+    },
+    {
+        "trophy_id": 1239,
+        "target_event_id": 302,
+        "type": 2,
+        "special_bonus_rate": 2000
+    },
+    {
+        "trophy_id": 1240,
+        "target_event_id": 302,
+        "type": 1,
+        "special_bonus_rate": 1000
     }
 ]

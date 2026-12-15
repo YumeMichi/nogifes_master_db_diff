@@ -868,5 +868,25 @@
         "bg_frame_flag": 0,
         "resource_id": 87,
         "link_value": ""
+    },
+    {
+        "splash_id": 88,
+        "splash_type": 2,
+        "disp_order": 88,
+        "start_date": 1797228000,
+        "end_date": 1798383599,
+        "bg_frame_flag": 0,
+        "resource_id": 88,
+        "link_value": "gacha@2328"
+    },
+    {
+        "splash_id": 89,
+        "splash_type": 2,
+        "disp_order": 89,
+        "start_date": 1797400800,
+        "end_date": 1798124399,
+        "bg_frame_flag": 0,
+        "resource_id": 89,
+        "link_value": ""
     }
 ]
